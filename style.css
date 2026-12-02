@@ -484,3 +484,9 @@ main,
 }
 .footer-links a:hover,
 .footer-links a:focus-visible { background: #d0d0d0; color: #262626; }
+.cuadro-imagen {
+    transition: background-image 0.5s ease-in-out;
+}
+#hero-title, #hero-author {
+    transition: opacity 0.3s ease-in-out;
+}
